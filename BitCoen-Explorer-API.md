@@ -6,6 +6,16 @@ Base API endpoint:
 
 ## /?method=getInfo
 Returns main info about network
+* **status** - "ok" or "error"
+* **data** - if status = "ok" data contains information about network
+* * **maxBlock** - Last network block index
+* * **peers** - Array of actual network peers
+* * **options** - Basic information about chain config
+* * * **genesisTiemstamp** - Network genesis timestamp
+* * * **precision** - Token precision
+* * **block** - Last block in blockchain
+* * * **index** - Block index
+* * * **index** - Block index
 
 
 ## /?method=getWalletInfo&wallet=WALLET_ADDRESS
