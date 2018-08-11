@@ -43,7 +43,25 @@ Returns income and outcome wallet transactions
 * **status** - "ok" or "error"
 * **data** - if status = "ok" data contains information about wallet transactions
 * * **income** - Array of income wallet transactions
+* * * [] - Transaction
+* * * * **amount** - Transaction amount in Mil
+* * * * **block** - Transaction block
+* * * * **block** - Transaction block
+* * * * **from** - Transaction sender wallet id
+* * * * **to** - Transaction recipient wallet id
+* * * * **timestamp** - Transaction timestamp
+* * * * **fromTimestamp** - Transaction activation timestamp
+* * * * **txh** - Transaction hash
 * * **outcome** - Array of outcome wallet transactions
+* * * [] - Transaction
+* * * * **amount** - Transaction amount in Mil
+* * * * **block** - Transaction block
+* * * * **block** - Transaction block
+* * * * **from** - Transaction sender wallet id
+* * * * **to** - Transaction recipient wallet id
+* * * * **timestamp** - Transaction timestamp
+* * * * **fromTimestamp** - Transaction activation timestamp
+* * * * **txh** - Transaction hash
 
 ## /?method=getTransactionByHash&hash=HASH
 HASH - Transaction hash
