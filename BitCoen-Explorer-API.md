@@ -23,9 +23,16 @@ Returns main info about network
 * * * **data** - Block data
 
 ## /?method=getWalletInfo&wallet=WALLET_ADDRESS
-WALLET_ADDRESS - Tiny or full wallet address
+* **WALLET_ADDRESS** - Tiny or full wallet address
 
 Returns info about address and balance
+* **status** - "ok" or "error"
+* **data** - if status = "ok" data contains information about network
+* * **balance** - Wallet balance
+* * **block** - Wallet block
+* * **id** - Wallet address
+* * **keysPair** - Wallet keys (only public)
+* * * **public** - Wallet publci key
 
 
 ## /?method=getWalletTransactions&wallet=WALLET_ADDRESS
