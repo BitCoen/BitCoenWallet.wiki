@@ -3,7 +3,7 @@ Integration of payments Bitcoin is extremely simple. Only one API method is need
 ## http(s)://pay.bitcoen.io/createDeposit/
 GET or POST params:
 * **callback** - The http or https address which will be called when deposit will be recived. See below
-* **receiverAddress** - **Full **BitCoen address to which the funds will be transferred
+* **receiverAddress** - **Full** BitCoen address to which the funds will be transferred
 
 Returns
 JSON structure
