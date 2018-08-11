@@ -2,7 +2,7 @@
 Explorer API provides some public exploring methods.
 
 Base API endpoint:
-**http://explorer.bitcoen.io/api_v1/**
+**http://explorer.bitcoen.io/api_v1**
 
 ## /?method=getInfo
 Returns main info about network
@@ -27,7 +27,7 @@ Returns main info about network
 
 Returns info about address and balance
 * **status** - "ok" or "error"
-* **data** - if status = "ok" data contains information about network
+* **data** - if status = "ok" data contains information about wallet
 * * **balance** - Wallet balance
 * * **block** - Wallet block
 * * **id** - Wallet address
@@ -36,10 +36,14 @@ Returns info about address and balance
 
 
 ## /?method=getWalletTransactions&wallet=WALLET_ADDRESS
-WALLET_ADDRESS - Tiny or full wallet address
+* **WALLET_ADDRESS** - Tiny or full wallet address
 
 Returns income and outcome wallet transactions
 
+* **status** - "ok" or "error"
+* **data** - if status = "ok" data contains information about wallet transactions
+* * **income** - Array of income wallet transactions
+* * **outcome** - Array of outcome wallet transactions
 
 ## /?method=getTransactionByHash&hash=HASH
 HASH - Transaction hash
