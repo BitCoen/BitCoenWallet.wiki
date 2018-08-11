@@ -3,7 +3,7 @@
 ## Node information
 
 ## BitCoen Payments
-* [BitCoen Payments API](BitCoen-Payment-API)
+* [BitCoen Payments API](BitCoen-Payments-API)
 
 ## BitCoen Explorer API
 
