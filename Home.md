@@ -1,7 +1,7 @@
 # Welcome to the BitCoen wiki!
 
 ## Node information
-* Building
+* [Building](Building)
 
 ## BitCoen Payments
 * [BitCoen Payments API](BitCoen-Payments-API)
