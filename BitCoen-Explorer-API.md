@@ -64,7 +64,7 @@ Returns income and outcome wallet transactions
 * * * * **txh** - Transaction hash
 
 ## /?method=getTransactionByHash&hash=HASH
-* * HASH - Transaction hash
+* **HASH** - Transaction hash
 
 Returns info about transaction
 
@@ -82,7 +82,20 @@ Returns info about transaction
 
 
 ## /?method=getTransactionsByBlockIndex&id=INDEX
-INDEX - Block index
+* **INDEX** - Block index
 
 Returns all transactions in block
+
+* **status** - "ok" or "error"
+* **data** - if status = "ok" data contains array of transactions
+* * * [] - Transaction
+* * * * **amount** - Transaction amount in Mil
+* * * * **block** - Transaction block
+* * * * **block** - Transaction block
+* * * * **from** - Transaction sender wallet id
+* * * * **to** - Transaction recipient wallet id
+* * * * **timestamp** - Transaction timestamp
+* * * * **fromTimestamp** - Transaction activation timestamp
+* * * * **txh** - Transaction hash
+
 
