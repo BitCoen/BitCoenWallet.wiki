@@ -15,8 +15,12 @@ Returns main info about network
 * * * **precision** - Token precision
 * * **block** - Last block in blockchain
 * * * **index** - Block index
-* * * **index** - Block index
-
+* * * **hash** - Block Hash
+* * * **previousHash** - Previous Block Hash
+* * * **sign** - Block sign or empty when block mined by LCPoA consensus
+* * * **timestamp** - Block timestamp
+* * * **startTimestamp** - Block mining start timestamp (Equals to timestamp for Trusted consensus)
+* * * **data** - Block data
 
 ## /?method=getWalletInfo&wallet=WALLET_ADDRESS
 WALLET_ADDRESS - Tiny or full wallet address
