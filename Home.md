@@ -1,6 +1,6 @@
 # Welcome to the BitCoen wiki!
 
-## Node information
+## Node and Wallet information
 * [Building](Building)
 
 ## BitCoen Payments
