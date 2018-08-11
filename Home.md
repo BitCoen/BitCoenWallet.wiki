@@ -5,7 +5,7 @@
 
 ## BitCoen Payments
 * [BitCoen Payments API](BitCoen-Payments-API)
-* [Exchange Rates Ticker](Exchange_Rates_Ticker)
+* [Exchange Rates Ticker](Exchange-Rates-Ticker)
 
 ## BitCoen Explorer API
 * [BitCoen Explorer API endpoint](http://explorer.bitcoen.io/api_v1/)
